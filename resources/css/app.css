@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --color-brand-dark: #0B2545;
+    --color-brand-slate: #134074;
+    --color-brand-accent: #2563EB;
+    --color-brand-accentHover: #1d4ed8;
+    --color-brand-accentLight: #eff6ff;
+
+    --color-semantic-textPrimary: #111827;
+    --color-semantic-textSecondary: #4B5563;
+    --color-semantic-bgPrimary: #FFFFFF;
+    --color-semantic-bgSecondary: #F9FAFB;
+    --color-semantic-success: #16A34A;
+    --color-semantic-warning: #D97706;
+    --color-semantic-danger: #DC2626;
+
+    --color-genesis-indigo: #6366F1;
+    --color-genesis-indigoHover: #4F46E5;
+    --color-genesis-indigoLight: rgba(99, 102, 241, 0.12);
+    --color-genesis-highlight: #20970B;
+    --color-genesis-neutral: #9C9C9C;
+    --color-genesis-bg: #FAFAFA;
+    --color-genesis-surface: #FFFFFF;
+    --color-genesis-textPrimary: #0A0A0A;
+    --color-genesis-textSecondary: #6B6B6B;
+    --color-genesis-borderSubtle: #E8E8EC;
+    --color-genesis-success: #10B981;
+    --color-genesis-warning: #F59E0B;
+    --color-genesis-error: #EF4444;
+
+    --font-sans: 'Inter', ui-sans-serif, sans-serif;
+    --font-outfit: 'Outfit', sans-serif;
+    --font-display: 'General Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
