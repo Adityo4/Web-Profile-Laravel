@@ -45,8 +45,6 @@ class DashboardController extends Controller
             $galleryItems = Gallery::orderBy('created_at', 'desc')->get();
         } elseif ($tab === 'testimonials') {
             $testimonials = Testimonial::all();
-        } elseif ($tab === 'logs') {
-            $auditLogs = AuditLog::orderBy('id', 'desc')->get();
         }
 
         return view('admin.dashboard', compact(
@@ -56,7 +54,6 @@ class DashboardController extends Controller
             'products',
             'galleryItems',
             'testimonials',
-            'auditLogs',
             'catChartLabels',
             'catChartCounts'
         ));

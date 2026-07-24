@@ -74,7 +74,7 @@
               </div>
               <h3 class="font-outfit font-bold text-xl text-brand-dark mb-4">Visi Kami</h3>
               <p class="font-body-md text-semantic-textSecondary leading-relaxed">
-                Menjadi supplier frozen food premium nomor satu di Indonesia yang dikenal karena keandalan sistem rantai dingin (<em>cold chain</em>), kejujuran dalam pelayanan, serta komitmen penuh dalam menyajikan produk pangan halal yang higienis dan bersertifikat demi menyukseskan bisnis kuliner para mitra.
+                Menjadi usaha dagang yang mampu memimpin situasi pasar dalam kondisi apa pun dengan omset yang optimal.
               </p>
             </div>
           </div>
@@ -88,24 +88,9 @@
                 </svg>
               </div>
               <h3 class="font-outfit font-bold text-xl text-brand-dark mb-4">Misi Kami</h3>
-              <ul class="space-y-3 font-caption-sm text-semantic-textSecondary">
-                <li class="flex items-start gap-2">
-                  <span class="text-brand-accent mt-1 select-none">✓</span>
-                  <span>Menyediakan variasi produk olahan beku berkualitas tinggi (nugget, sosis, bakso, dimsum, kentang) dengan standar bahan baku terbaik.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-brand-accent mt-1 select-none">✓</span>
-                  <span>Menerapkan standar sanitasi dan rantai dingin terintegrasi dalam penyimpanan dan proses distribusi guna menjaga nutrisi dan tekstur makanan.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-brand-accent mt-1 select-none">✓</span>
-                  <span>Menawarkan solusi kemitraan kustom dengan harga yang kompetitif, pelayanan profesional, dan skema pengiriman tepat waktu.</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-brand-accent mt-1 select-none">✓</span>
-                  <span>Memastikan integritas produk 100% halal dan mematuhi seluruh sertifikasi regulasi keamanan pangan nasional.</span>
-                </li>
-              </ul>
+              <p class="font-body-md text-semantic-textSecondary leading-relaxed">
+                Membantu mempermudah dalam hal penyediaan barang-barang tersebut, karena kami lihat dalam kondisi cuaca dan harga di pasar yang tidak menentu, maka kami akan berusaha sebaik mungkin untuk menyediakan barang-barang sesuai dengan kebutuhan Bapak dan Ibu, dan kami tidak terpengaruh dengan cuaca dan harga di pasaran, serta mampu tampil sebagai usaha dagang profesional yang pantas.
+              </p>
             </div>
           </div>
         </div>

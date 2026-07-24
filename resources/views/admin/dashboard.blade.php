@@ -545,28 +545,6 @@
       </div>
     </section>
 
-  <!-- Tab 6: RIWAYAT AKTIVITAS -->
-  @elseif($tab === 'logs')
-    <section id="tab-logs" class="space-y-8 animate-fade-in text-left">
-      <div>
-        <span class="text-[11px] uppercase tracking-wider font-bold text-genesis-indigo block mb-1">AUDIT SYSTEM LOGS</span>
-        <h1 class="font-display font-bold text-4xl text-genesis-textPrimary tracking-tight">Riwayat Log Aktivitas</h1>
-      </div>
-
-      <div class="bg-genesis-surface border border-genesis-borderSubtle rounded-[12px] overflow-hidden">
-        <div class="divide-y divide-genesis-borderSubtle font-mono text-[13px]">
-          @forelse($auditLogs as $log)
-            <div class="flex gap-4 py-2.5 px-4 hover:bg-[#FAFAFA] transition-colors font-mono text-xs text-left">
-              <span class="text-genesis-indigo shrink-0">[{{ $log->created_at->format('Y-m-d H:i:s') }}]</span>
-              <span class="text-genesis-textSecondary font-semibold shrink-0">IP: {{ $log->ip_address }}</span>
-              <span class="text-genesis-textPrimary"><strong class="text-genesis-indigo">{{ $log->action }}</strong>: {{ $log->details }}</span>
-            </div>
-          @empty
-            <div class="p-8 text-center text-genesis-textSecondary text-sm">Belum ada riwayat aktivitas log.</div>
-          @endforelse
-        </div>
-      </div>
-    </section>
 
   <!-- Tab 7: PENGATURAN AKUN -->
   @elseif($tab === 'account')
